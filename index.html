@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mille-pattes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="jeu">
+    <h1>Mille-pattes</h1>
+    <div id="score" class="score">Étoiles : 0</div>
+    <div class="ecran">
+      <canvas id="gameCanvas" width="800" height="600" aria-label="Jeu du Mille-pattes"></canvas>
+    </div>
+    <button id="startButton" class="start-button" type="button">JOUER</button>
+    <div id="controls" class="controles" aria-label="Commandes">
+      <button id="leftButton" class="control-button" type="button" aria-label="Aller à gauche">◀</button>
+      <button id="shootButton" class="control-button shoot" type="button" aria-label="Tirer">TIR</button>
+      <button id="rightButton" class="control-button" type="button" aria-label="Aller à droite">▶</button>
+    </div>
+    <p class="instructions">Flèches ← → ou A/D pour bouger.<br>Barre d’espace pour tirer.</p>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
